@@ -1,0 +1,8 @@
+{
+  "name": "tamajaq-pronounce",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Yunus Kounkourou",
+  "main": "pron.js",
+  "scripts": { "test": "node tests/parity.mjs" }
+}

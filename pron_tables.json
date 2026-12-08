@@ -1,0 +1,306 @@
+{
+ "_comment": "Shared by ipa.py (Python) and pron.js (JavaScript). Sound values: Prasse (Dictionnaire touareg-français, intro pp. XI-XXII), Kossmann (A Grammar of Ayer Tuareg, ch. 2), checked against the Aïr and Tawellemet New Testaments (c = palatalised t, dj = palatalised d, final e/o written ay/aw in Tawellemet).",
+ "cons": {
+  "b": [
+   "b",
+   "b"
+  ],
+  "d": [
+   "d",
+   "d"
+  ],
+  "f": [
+   "f",
+   "f"
+  ],
+  "g": [
+   "g",
+   "g"
+  ],
+  "h": [
+   "h",
+   "h"
+  ],
+  "k": [
+   "k",
+   "k"
+  ],
+  "l": [
+   "l",
+   "l"
+  ],
+  "m": [
+   "m",
+   "m"
+  ],
+  "n": [
+   "n",
+   "n"
+  ],
+  "p": [
+   "p",
+   "p"
+  ],
+  "r": [
+   "r",
+   "r"
+  ],
+  "s": [
+   "s",
+   "s"
+  ],
+  "t": [
+   "t",
+   "t"
+  ],
+  "v": [
+   "v",
+   "v"
+  ],
+  "w": [
+   "w",
+   "w"
+  ],
+  "x": [
+   "x",
+   "kh"
+  ],
+  "z": [
+   "z",
+   "z"
+  ],
+  "q": [
+   "q",
+   "q"
+  ],
+  "y": [
+   "j",
+   "y"
+  ],
+  "c": [
+   "tʃ",
+   "ch"
+  ],
+  "č": [
+   "tʃ",
+   "ch"
+  ],
+  "j": [
+   "ʒ",
+   "j"
+  ],
+  "š": [
+   "ʃ",
+   "sh"
+  ],
+  "ž": [
+   "ʒ",
+   "j"
+  ],
+  "ǧ": [
+   "dʒ",
+   "j"
+  ],
+  "ɣ": [
+   "ɣ",
+   "gh"
+  ],
+  "ŋ": [
+   "ŋ",
+   "ng"
+  ],
+  "ɲ": [
+   "ɲ",
+   "ny"
+  ]
+ },
+ "vowels": {
+  "a": [
+   "a",
+   "ah",
+   "aˤ"
+  ],
+  "ă": [
+   "ɐ",
+   "uh",
+   "ɐˤ"
+  ],
+  "ə": [
+   "ə",
+   "ə",
+   "ɜˤ"
+  ],
+  "e": [
+   "e",
+   "eh",
+   "ɛˤ"
+  ],
+  "i": [
+   "i",
+   "ee",
+   "ɪˤ"
+  ],
+  "o": [
+   "o",
+   "oh",
+   "ɔˤ"
+  ],
+  "u": [
+   "u",
+   "oo",
+   "ʊˤ"
+  ]
+ },
+ "vowel_alias": {
+  "ǝ": "ə",
+  "ä": "ă",
+  "ɐ": "ă",
+  "ɑ": "ă"
+ },
+ "uvular": [
+  "ɣ",
+  "x",
+  "q"
+ ],
+ "palatalise": {
+  "t": "č",
+  "d": "ǧ",
+  "s": "š",
+  "z": "ž",
+  "n": "ɲ"
+ },
+ "no_palatal_d": [
+  "di",
+  "din",
+  "tedist"
+ ],
+ "emphatic_ipa": {
+  "a": "ɑˤ"
+ },
+ "key": {
+  "vowels": [
+   [
+    "a",
+    "ah",
+    "a in father",
+    "a"
+   ],
+   [
+    "ă",
+    "uh",
+    "u in cut, but short",
+    "ɐ"
+   ],
+   [
+    "ə",
+    "ə",
+    "the a in about, very short (often swallowed)",
+    "ə"
+   ],
+   [
+    "e",
+    "eh",
+    "e in bed",
+    "e"
+   ],
+   [
+    "i",
+    "ee",
+    "ee in see",
+    "i"
+   ],
+   [
+    "o",
+    "oh",
+    "o in go, but pure (no glide)",
+    "o"
+   ],
+   [
+    "u",
+    "oo",
+    "oo in moon",
+    "u"
+   ]
+  ],
+  "consonants": [
+   [
+    "š",
+    "sh",
+    "sh in shop",
+    "ʃ"
+   ],
+   [
+    "ž",
+    "j",
+    "the j of Tamajaq (French j in ‘jour’, close to English j; IPA ʒ)",
+    "ʒ"
+   ],
+   [
+    "č / ty",
+    "ch",
+    "ch in church (Tayərt, for t before i)",
+    "tʃ"
+   ],
+   [
+    "ǧ / dy",
+    "j",
+    "j in jam (Tayərt, for d before i): said just like ž",
+    "dʒ"
+   ],
+   [
+    "ɣ",
+    "gh",
+    "like the French or Arabic r in ‘rouge’, ‘غ’: a gargled g",
+    "ɣ"
+   ],
+   [
+    "x",
+    "kh",
+    "like ch in Scottish ‘loch’, Arabic ‘خ’",
+    "x"
+   ],
+   [
+    "q",
+    "q",
+    "k pronounced further back in the throat",
+    "q"
+   ],
+   [
+    "ŋ",
+    "ng",
+    "ng in sing",
+    "ŋ"
+   ],
+   [
+    "y",
+    "y",
+    "y in yes",
+    "j"
+   ],
+   [
+    "g",
+    "g",
+    "g in go (always hard)",
+    "g"
+   ],
+   [
+    "r",
+    "r",
+    "a quick rolled or tapped r",
+    "r"
+   ],
+   [
+    "ṭ ḍ ẓ ṣ ṛ ḷ …",
+    "ṭ ḍ ẓ ṣ ṛ ḷ …",
+    "dotted letter = emphatic: say it with the tongue pulled back and the throat tight, as in Arabic ط ض ظ ص",
+    "tˤ dˤ zˤ sˤ"
+   ],
+   [
+    "doubled letters",
+    "kk, ss …",
+    "held twice as long, with a tiny pause (ək-kuh)",
+    "kː"
+   ]
+  ]
+ }
+}
